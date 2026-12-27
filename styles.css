@@ -28,7 +28,7 @@ button{cursor:pointer}
 .nav-item:focus-visible{outline:2px solid #78a580;outline-offset:2px}
 .nav-count{min-width:19px;margin-left:auto;background:#e4efe5;color:#4b8158;padding:3px 6px;border-radius:20px;font-size:10px;line-height:1;text-align:center}
 .sidebar-bottom{margin-top:auto}
-.system-status{border-top:1px solid #edf0ec;border-bottom:1px solid #edf0ec;padding:16px 3px;display:flex;align-items:center;gap:10px}
+.system-status{width:100%;border-left:0;border-right:0;background:transparent;text-align:left;color:inherit;font:inherit;cursor:pointer;border-top:1px solid #edf0ec;border-bottom:1px solid #edf0ec;padding:16px 3px;display:flex;align-items:center;gap:10px}
 .status-dot,.live-badge>span,.demo-pill>span{display:inline-block;width:7px;height:7px;background:#66a872;border-radius:50%}
 .system-status strong{font-size:10px}
 .profile{display:flex;align-items:center;gap:9px;padding:15px 3px 0}

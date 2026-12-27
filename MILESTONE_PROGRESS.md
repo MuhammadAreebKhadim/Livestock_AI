@@ -1,6 +1,6 @@
 # Milestone Progress
 
-**Last updated:** 2026-12-17
+**Last updated:** 2026-12-27
 
 | Milestone | Status | Evidence / notes |
 |---|---|---|
@@ -12,7 +12,7 @@
 | M1.6 Video upload and processing pipeline | Pending | Existing video selection is local browser preview only; it does not upload or process video. |
 | M2.1–M2.5 Tracking and behavior | Pending | No tracking, behavior classification, activity extraction, or evaluation. |
 | M3.1–M3.6 Backend and intelligence | Pending | No persistent activity, baseline, anomaly, alert, or API integration. |
-| M4.1–M4.8 Frontend and complete integration | Pending | The React app is currently a setup/health-check shell only. Public pages, animal management, monitoring workflows, API-backed dashboards, and analytics remain unimplemented; the original dashboard still uses illustrative static data. |
+| M4.1–M4.8 Frontend and complete integration | Pending | React now opens on the responsive farm overview dashboard. Sidebar links navigate to dashboard sections, local video selection previews in-browser, the notice can be dismissed, and the API health status is shown. Metrics, charts, activity distribution, and alerts are illustrative; animal management and API-backed farm monitoring remain unimplemented. |
 
 ## Current verification
 
@@ -27,6 +27,9 @@
 - Frontend browser check at `http://127.0.0.1:5173`: rendered the React workspace and displayed the API as connected.
 - `http://127.0.0.1:5173/api/health`: returned `{"status":"ok"}` through the Vite proxy to FastAPI.
 - Frontend dependency installation reported 0 vulnerabilities.
+- After replacing the setup shell with the dashboard, `frontend\npm run build` and `frontend\npm run lint` both passed.
+- Browser validation confirmed the dashboard renders, the Alerts navigation updates the URL to `#alerts`, and the prototype notice dismisses successfully.
+- Local video selection/removal has not been exercised with a sample clip in this browser session; all dashboard metrics and alerts remain sample data.
 
 ## Next milestone
 
